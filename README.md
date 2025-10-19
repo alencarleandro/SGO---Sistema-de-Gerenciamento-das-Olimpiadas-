@@ -145,52 +145,6 @@ SGO---Sistema-de-Gerenciamento-das-Olimpiadas/
     └── diagrama-de-implantação.drawio
 ```
 
-## 🎓 Informações Acadêmicas
-
-| Campo | Informação |
-|-------|------------|
-| **Curso** | Engenharia de Software |
-| **Disciplina** | Projeto de Software |
-| **Professor** | João Paulo Carneiro Aramuni |
-| **Período** | 4º |
-| **Trabalho** | Primeira entrega - Projeto de Software |
-| **Valor** | 10 pontos |
-
-## 📝 Regras de Negócio
-
-1. **🏆 Cadastro de Competições**: Sistema deve permitir cadastro completo com modalidade, data, horário, local e lista de atletas inscritos.
-
-2. **👥 Inscrição de Atletas**: Atletas de diferentes países podem se inscrever em várias competições, mas só podem representar um país por modalidade.
-
-3. **🏟️ Alocação de Locais**: Locais devem ser alocados evitando conflitos de horário, com apenas uma competição por local por vez.
-
-4. **🏅 Controle de Resultados**: Resultados devem ser registrados determinando vencedores e classificados (1º, 2º, 3º lugares).
-
-5. **📊 Relatórios de Medalhas**: Sistema deve gerar relatórios mostrando desempenho de cada país baseado em medalhas de ouro, prata e bronze.
-
-## 🚀 Como Executar
-
-### Pré-requisitos
-- ☕ Java 11 ou superior
-- 🗄️ Banco de dados configurado
-- ☁️ Ambiente de nuvem configurado
-
-### Instalação
-1. Clone o repositório
-2. Configure as variáveis de ambiente
-3. Execute os serviços na ordem correta
-4. Acesse a interface web
-
-## 👥 Contribuidores
-
-- **Leandro Alencar** - Desenvolvedor Principal
-
-## 📄 Licença
-
-Este projeto foi desenvolvido para fins acadêmicos como parte da disciplina de Projeto de Software.
-
----
-
 <div align="center">
   <p>🏅 <strong>Sistema de Gestão das Olimpíadas</strong> 🏅</p>
   <p>Desenvolvido com ❤️ para a disciplina de Projeto de Software</p>
