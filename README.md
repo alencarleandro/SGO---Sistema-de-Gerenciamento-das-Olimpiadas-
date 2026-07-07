@@ -1,151 +1,76 @@
-# 🏅 SGO - Sistema de Gestão das Olimpíadas
-
 <div align="center">
-  <img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellow" alt="Status do Projeto">
-  <img src="https://img.shields.io/badge/Disciplina-Projeto%20de%20Software-blue" alt="Disciplina">
-  <img src="https://img.shields.io/badge/Curso-Engenharia%20de%20Software-green" alt="Curso">
-  <img src="https://img.shields.io/badge/Professor-João%20Paulo%20Carneiro%20Aramuni-orange" alt="Professor">
+  <img src="assets/logo.svg" width="130" alt="Logo SGO" />
+
+  <h1>SGO - Sistema de Gerenciamento das Olimpiadas</h1>
+
+  <p>Repositorio de modelagem e documentacao para um sistema de gestao olimpica baseado em competicoes, atletas, locais e resultados.</p>
+
+  <p>
+    <img src="https://img.shields.io/badge/UML-modelagem-7C3AED?style=for-the-badge" alt="UML" />
+    <img src="https://img.shields.io/badge/Microservices-arquitetura-0F766E?style=for-the-badge" alt="Microservices" />
+    <img src="https://img.shields.io/badge/REST%20API-proposta-2563EB?style=for-the-badge" alt="REST API" />
+    <img src="https://img.shields.io/badge/Amazon%20SQS-mensageria-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon SQS" />
+  </p>
 </div>
 
-## 📋 Sobre o Projeto
+## Sobre o projeto
 
-O **Sistema de Gestão das Olimpíadas (SGO)** é uma aplicação desenvolvida para coordenar os diferentes aspectos dos Jogos Olímpicos, permitindo o gerenciamento completo de competições, inscrições de atletas, alocação de locais e controle de resultados.
+O SGO e uma proposta academica de sistema para coordenar os principais processos de uma olimpiada: cadastro de competicoes, inscricao de atletas, alocacao de locais, registro de resultados e relatorios de medalhas por pais.
 
-### 🎯 Objetivos do Sistema
+Este repositorio concentra a modelagem do sistema, com diagramas UML e descricao das historias de usuario. Ele funciona como documentacao de arquitetura e produto.
 
-- ✅ Cadastro e gerenciamento de competições
-- 👥 Inscrição de atletas de diferentes países
-- 🏟️ Alocação inteligente de locais para as provas
-- 🏆 Controle e registro de resultados
-- 📊 Geração de relatórios de medalhas por país
+## Stack e tecnologias propostas
 
-## 🏗️ Arquitetura do Sistema
+| Camada | Tecnologias e conceitos |
+| --- | --- |
+| Modelagem | UML, diagramas de classes, componentes, implantacao e pacotes |
+| Arquitetura | Microservicos, API Gateway, comunicacao assincrona |
+| Backend proposto | Java, Spring Boot, REST API, JPA/Hibernate |
+| Mensageria proposta | Amazon SQS |
+| Frontend proposto | HTML, CSS, JavaScript, interface web responsiva |
+| Infraestrutura proposta | Cloud computing, Docker, HTTPS, banco de dados |
 
-O SGO foi projetado seguindo uma arquitetura de microserviços com os seguintes componentes principais:
+## Funcionalidades planejadas
 
-- **🌐 Interface Web**: Frontend responsivo para interação dos usuários
-- **🔌 API Gateway**: Ponto de entrada único para todas as requisições
-- **⚡ Serviços Especializados**: Microserviços para competições, inscrições e relatórios
-- **📨 Message Queue**: Sistema de filas (SQS) para comunicação assíncrona
-- **🗄️ Banco de Dados**: Persistência de dados com múltiplas instâncias
+- Cadastro e gerenciamento de competicoes.
+- Inscricao de atletas por pais e modalidade.
+- Alocacao de locais com verificacao de disponibilidade.
+- Registro de resultados por competicao.
+- Geracao de relatorios e quadro de medalhas.
 
-## 📚 Histórias de Usuário
+## Historias de usuario
 
-### US01 - Cadastro de Competições
-**Como** um organizador das Olimpíadas  
-**Eu quero** cadastrar competições com modalidade, data, horário e local  
-**Para que** possa organizar o cronograma dos jogos
+| Codigo | Historia |
+| --- | --- |
+| US01 | Cadastro de competicoes com modalidade, data, horario e local |
+| US02 | Inscricao de atletas em competicoes |
+| US03 | Alocacao de locais sem conflito de horario |
+| US04 | Registro de resultados e medalhas |
+| US05 | Relatorios de medalhas por pais |
 
-**Critérios de Aceitação:**
-- Deve permitir cadastrar nome da modalidade
-- Deve definir data e horário da competição
-- Deve associar um local específico
-- Deve manter lista de atletas inscritos
+## Diagramas
 
-### US02 - Inscrição de Atletas
-**Como** um atleta  
-**Eu quero** me inscrever em competições específicas  
-**Para que** possa participar dos jogos olímpicos
+| Diagrama | Arquivo |
+| --- | --- |
+| Classes | `Diagramas/DiagramaDeClasses.PNG` |
+| Componentes | `Diagramas/DiagramaDeComponentes.PNG` |
+| Implantacao | `Diagramas/DiagramaDeImplantacao.PNG` |
+| Pacotes | `Diagramas/DiagramaDePacotes.PNG` |
 
-**Critérios de Aceitação:**
-- Atleta deve pertencer a um país específico
-- Pode participar de múltiplas competições
-- Só pode representar um país por modalidade
-- Deve ter dados pessoais completos
+## Estrutura
 
-### US03 - Alocação de Locais
-**Como** um organizador  
-**Eu quero** alocar locais para competições  
-**Para que** evite conflitos de horário e maximize o uso dos espaços
-
-**Critérios de Aceitação:**
-- Um local só pode abrigar uma competição por vez
-- Deve verificar disponibilidade antes da alocação
-- Deve considerar capacidade do local
-- Deve evitar conflitos de horário
-
-### US04 - Registro de Resultados
-**Como** um juiz/árbitro  
-**Eu quero** registrar os resultados das competições  
-**Para que** seja possível determinar os vencedores e classificados
-
-**Critérios de Aceitação:**
-- Deve registrar posição do atleta (1º, 2º, 3º lugar)
-- Deve registrar marca/tempo do atleta
-- Deve determinar automaticamente o tipo de medalha
-- Deve atualizar quadro de medalhas do país
-
-### US05 - Relatórios de Medalhas
-**Como** um organizador ou espectador  
-**Eu quero** visualizar relatórios de medalhas por país  
-**Para que** possa acompanhar o desempenho das nações
-
-**Critérios de Aceitação:**
-- Deve mostrar total de medalhas por país
-- Deve separar por tipo (ouro, prata, bronze)
-- Deve permitir ordenação por quantidade
-- Deve ser atualizado em tempo real
-
-## 📊 Diagramas UML
-
-### 🎭 Diagrama de Classes
-<img width="800px" height="600px" src="./Diagramas/DiagramaDeClasses.PNG" alt="Diagrama de Classes"/>
-
-O diagrama de classes apresenta a estrutura principal do sistema com as entidades: **Competição**, **Atleta**, **Local**, **Resultado**, **País** e **Inscrição**, mostrando seus atributos, métodos e relacionamentos.
-
-### 🧩 Diagrama de Componentes
-<img width="800px" height="600px" src="./Diagramas/DiagramaDeComponentes.PNG" alt="Diagrama de Componentes"/>
-
-Este diagrama ilustra a arquitetura de microserviços do sistema, mostrando como a interface web se comunica com a API REST, que utiliza filas SQS para distribuir tarefas entre os serviços especializados.
-
-### 🚀 Diagrama de Implantação
-<img width="800px" height="600px" src="./Diagramas/DiagramaDeImplantacao.PNG" alt="Diagrama de Implantação"/>
-
-O diagrama de implantação mostra a arquitetura física do sistema, incluindo o dispositivo cliente, servidor de aplicação em nuvem com os microserviços, e o servidor de banco de dados.
-
-### 📦 Diagrama de Pacotes
-<img width="800px" height="600px" src="./Diagramas/DiagramaDePacotes.PNG" alt="Diagrama de Pacotes"/>
-
-Este diagrama organiza o sistema em pacotes lógicos (controller, service, repository, model, DTO, mapper, exception, config), mostrando as dependências entre as camadas da aplicação.
-
-## 🛠️ Tecnologias Utilizadas
-
-### Backend
-- ☕ **Java** - Linguagem principal
-- 🍃 **Spring Boot** - Framework para microserviços
-- 🗄️ **JPA/Hibernate** - Persistência de dados
-- 📨 **Amazon SQS** - Sistema de mensageria
-- 🔌 **REST API** - Comunicação entre serviços
-
-### Frontend
-- 🌐 **Web Interface** - Interface responsiva
-- 📱 **HTML/CSS/JavaScript** - Tecnologias web
-
-### Infraestrutura
-- ☁️ **Cloud Computing** - Servidor de aplicação
-- 🐳 **Docker** - Containerização
-- 🗄️ **Database Server** - Servidor de banco de dados
-- 🔒 **HTTPS** - Comunicação segura
-
-## 📁 Estrutura do Projeto
-
-```
-SGO---Sistema-de-Gerenciamento-das-Olimpiadas/
-├── 📄 README.md
-├── 📁 Diagramas/
-│   ├── 🎭 DiagramaDeClasses.PNG
-│   ├── 🧩 DiagramaDeComponentes.PNG
-│   ├── 🚀 DiagramaDeImplantacao.PNG
-│   └── 📦 DiagramaDePacotes.PNG
-└── 📁 modelagens/
-    ├── diagrama-de-caso-de-uso.drawio
-    ├── diagrama-de-classes.drawio
-    ├── diagrama-de-pacotes.drawio
-    ├── diagrama-de-componentes.drawio
-    └── diagrama-de-implantação.drawio
+```text
+.
+|-- assets/
+|   `-- logo.svg
+|-- Diagramas/
+|   |-- DiagramaDeClasses.PNG
+|   |-- DiagramaDeComponentes.PNG
+|   |-- DiagramaDeImplantacao.PNG
+|   `-- DiagramaDePacotes.PNG
+`-- README.md
 ```
 
-<div align="center">
-  <p>🏅 <strong>Sistema de Gestão das Olimpíadas</strong> 🏅</p>
-  <p>Desenvolvido com ❤️ para a disciplina de Projeto de Software</p>
-</div>
+## Observacao
+
+Este repositorio documenta a concepcao do sistema. A stack acima representa a arquitetura proposta nos diagramas e na descricao do projeto.
